@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-image: url("../assets/bg.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+}
+
+.left h1 {
+  font-size: 48px;
+  color: white;
+}
+
+.left p {
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.nova {
+  color: #4da3ff;
+  font-weight: 600;
+}
+
+.star {
+  color: #ffd700;
+  font-weight: 600;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+}
+
+.btn-login {
+  background: #4da3ff;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  padding: 60px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left {
+  max-width: 50%;
+}
+
+.left h1 {
+  font-size: 48px;
+}
+
+.left span {
+  color: #4da3ff;
+}
+
+.left p {
+  margin: 20px 0;
+  color: #ccc;
+}
+
+.buttons button {
+  margin-right: 10px;
+  padding: 12px 18px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background: #4da3ff;
+  color: white;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.stats {
+  display: flex;
+  margin-top: 30px;
+}
+
+.stats div {
+  margin-right: 30px;
+}
+
+.stats h3 {
+  font-size: 28px;
+  color: #4da3ff;
+}
+
+.login-box {
+  background: rgba(19, 42, 92, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.tabs {
+  display: flex;
+  margin: 15px 0;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: #1d3c7a;
+  color: white;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.tabs .active {
+  background: #4da3ff;
+}
+
+.login-box input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background: #4da3ff;
+  border: none;
+  border-radius: 25px;
+  margin-top: 10px;
+  color: white;
+}
+
+.create-btn {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 25px;
+  color: white;
+}
+
+.or {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media(max-width: 768px) {
+
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    background: #132a5c;
+    flex-direction: column;
+    width: 200px;
+    display: none;
+    padding: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left, .right {
+    max-width: 100%;
+  }
+}
+
+
+.hidden {
+  display: none;
+}
+
+.link {
+  text-align: center;
+  margin-top: 10px;
+  cursor: pointer;
+  color: #ccc;
+}
+
+.link:hover {
+  color: #4da3ff;
+}
